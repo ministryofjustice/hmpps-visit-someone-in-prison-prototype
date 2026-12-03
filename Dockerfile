@@ -13,6 +13,7 @@ RUN addgroup -g 1017 -S appgroup \
 
 WORKDIR /app
 
+RUN npm install -g npm@12
 COPY package*.json .npmrc ./
 RUN NPM_CONFIG_AUDIT=false NPM_CONFIG_FUND=false npm ci
 
