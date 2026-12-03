@@ -3,12 +3,11 @@
     "dev": "govuk-prototype-kit dev",
     "serve": "govuk-prototype-kit serve",
     "start": "govuk-prototype-kit start",
-    "security_audit": "npx audit-ci --config audit-ci.json",
-    "setup": "npm ci && hmpps-npm-script-run-allowlist"
+    "security_audit": "npx audit-ci --config audit-ci.json"
   },
   "engines": {
-    "node": "^24",
-    "npm": "^11"
+    "node": "^26",
+    "npm": "^12"
   },
   "dependencies": {
     "@govuk-one-login/service-header": "^7.0.1",
@@ -16,12 +15,11 @@
     "@ministryofjustice/frontend": "12.0.1",
     "accessible-autocomplete": "^3.0.2",
     "govuk-frontend": "6.6.0",
-    "govuk-prototype-kit": "14.0.3",
+    "govuk-prototype-kit": "14.0.4",
     "hmrc-frontend": "7.48.0",
     "jquery": "4.1.0"
   },
   "devDependencies": {
-    "@ministryofjustice/hmpps-npm-script-allowlist": "0.1.0",
     "audit-ci": "7.1.0"
   }
 }

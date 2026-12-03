@@ -2,4 +2,3 @@
 node_modules/*
 public
 !.npmrc
-!.allowed-scripts.mjs
