@@ -15,7 +15,7 @@
     "@ministryofjustice/frontend": "12.0.1",
     "accessible-autocomplete": "^3.0.2",
     "govuk-frontend": "6.6.0",
-    "govuk-prototype-kit": "14.0.4",
+    "govuk-prototype-kit": "14.0.5",
     "hmrc-frontend": "7.48.0",
     "jquery": "4.1.0"
   },
